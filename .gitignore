@@ -1,0 +1,14 @@
+# Data and DB (regenerate with scripts)
+data/raw/*.csv
+data/cleaned/*.csv
+data/*.db
+# Python
+venv/
+__pycache__/
+*.pyc
+# IDE
+.idea/
+.vscode/
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+Declining revenue regions (last 6m vs prior 6m): None
+
+Low-margin regions (margin < 15%): None
