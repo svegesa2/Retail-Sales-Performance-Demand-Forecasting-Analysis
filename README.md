@@ -1,4 +1,4 @@
-# Centralized Analytics Pipeline — BI + SQL Project
+# Retail Sales Performance & Demand Forecasting Analysis
 
 Enterprise BI pipeline for **revenue**, **profit**, **customer value**, and **operational** KPIs. End-to-end flow: raw data → cleaning → SQL KPI engineering → advanced analysis → outputs for a BI dashboard and executive insights.
 
